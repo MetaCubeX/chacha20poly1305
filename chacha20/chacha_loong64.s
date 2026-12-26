@@ -4,7 +4,7 @@
 
 // derived from chacha_arm64.s
 
-//go:build gc && !purego
+//go:build gc && !purego && go1.26
 
 #include "textflag.h"
 

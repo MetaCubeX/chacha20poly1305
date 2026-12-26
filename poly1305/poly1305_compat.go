@@ -16,18 +16,18 @@
 // However, in this package AES isn't used and the one-time key is specified
 // directly.
 //
-// Deprecated: Poly1305 as implemented by this package is a cryptographic
+// Poly1305 as implemented by this package is a cryptographic
 // building block that is not safe for general purpose use.
 // For encryption, use the full ChaCha20-Poly1305 construction implemented by
-// golang.org/x/crypto/chacha20poly1305. For authentication, use a general
+// github.com/metacubex/chacha20poly1305. For authentication, use a general
 // purpose MAC such as HMAC implemented by crypto/hmac.
 package poly1305
 
-import "golang.org/x/crypto/internal/poly1305"
+import "github.com/metacubex/chacha20poly1305/internal/poly1305"
 
 // TagSize is the size, in bytes, of a poly1305 authenticator.
 //
-// For use with golang.org/x/crypto/chacha20poly1305, chacha20poly1305.Overhead
+// For use with github.com/metacubex/chacha20poly1305, chacha20poly1305.Overhead
 // can be used instead.
 const TagSize = 16
 

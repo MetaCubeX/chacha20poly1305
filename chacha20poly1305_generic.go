@@ -7,9 +7,9 @@ package chacha20poly1305
 import (
 	"encoding/binary"
 
-	"golang.org/x/crypto/chacha20"
-	"golang.org/x/crypto/internal/alias"
-	"golang.org/x/crypto/internal/poly1305"
+	"github.com/metacubex/chacha20poly1305/chacha20"
+	"github.com/metacubex/chacha20poly1305/internal/alias"
+	"github.com/metacubex/chacha20poly1305/internal/poly1305"
 )
 
 func writeWithPadding(p *poly1305.MAC, b []byte) {

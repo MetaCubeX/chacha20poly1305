@@ -6,7 +6,7 @@
 
 package chacha20
 
-import "golang.org/x/sys/cpu"
+import "github.com/metacubex/cpu"
 
 var haveAsm = cpu.S390X.HasVX
 

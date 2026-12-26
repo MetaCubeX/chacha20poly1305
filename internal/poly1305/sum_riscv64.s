@@ -119,7 +119,7 @@ multiply:
 	OR	X19, X23, X19
 	ADD	X19, X11, X11
 
-	SUB	$16, X7, X7
+	ADD	$-16, X7, X7
 	BGE	X7, X8, loop
 
 tail:
@@ -135,8 +135,8 @@ flush_buffer:
 	SLL	$8, X15, X15
 	OR	X19, X23, X16
 	XOR	X20, X15
-	SUB	$1, X7, X7
-	SUB	$1, X6, X6
+	ADD	$-1, X7, X7
+	ADD	$-1, X6, X6
 	BNE	X7, X0, flush_buffer
 
 	ADD	X15, X9
